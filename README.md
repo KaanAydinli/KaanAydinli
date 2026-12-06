@@ -15,26 +15,26 @@
                       
 ## Coding languages that I use  
 
-<img src="TypeScript.svg" width="50" />
-<img src="JavaScript.svg" width="50" />
-<img src="CPP.svg" width="50" />
-<img src="HTML.svg" width="50" />
-<img src="CSS.svg" width="50" />
-<img src="Java-Light.svg" width="50" />
-<img src="Python-Dark.svg" width="50" />
+<img src="icons/TypeScript.svg" width="50" />
+<img src="icons/JavaScript.svg" width="50" />
+<img src="icons/CPP.svg" width="50" />
+<img src="icons/HTML.svg" width="50" />
+<img src="icons/CSS.svg" width="50" />
+<img src="icons/Java-Light.svg" width="50" />
+<img src="icons/Python-Dark.svg" width="50" />
  
 ## My Tech Stack 
 
-<img src="Git.svg" width="50" />
-<img src="Github-Dark.svg" width="50" />
-<img src="MongoDB.svg" width="50" />
-<img src="NodeJS-Dark.svg" width="50" />
-<img src="Vite-Dark.svg" width="50" />
-<img src="Electron.svg" width="50" />
-<img src="ExpressJS-Light.svg" width="50" />
-<img src="Docker.svg" width="50" />
-<img src="Chroma.svg" width="50" />
-<img src="playwright-seeklogo.svg" width="50" />
+<img src="icons/Git.svg" width="50" />
+<img src="icons/Github-Dark.svg" width="50" />
+<img src="icons/MongoDB.svg" width="50" />
+<img src="icons/NodeJS-Dark.svg" width="50" />
+<img src="icons/Vite-Dark.svg" width="50" />
+<img src="icons/Electron.svg" width="50" />
+<img src="icons/ExpressJS-Light.svg" width="50" />
+<img src="icons/Docker.svg" width="50" />
+<img src="icons/Chroma.svg" width="50" />
+<img src="icons/Playwright.svg" width="50" />
 
   
 
