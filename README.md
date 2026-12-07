@@ -17,9 +17,6 @@
 
 <img src="icons/TypeScript.svg" width="50" />
 <img src="icons/JavaScript.svg" width="50" />
-<img src="icons/CPP.svg" width="50" />
-<img src="icons/HTML.svg" width="50" />
-<img src="icons/CSS.svg" width="50" />
 <img src="icons/Java-Light.svg" width="50" />
 <img src="icons/Python-Dark.svg" width="50" />
  
@@ -27,13 +24,11 @@
 
 <img src="icons/Git.svg" width="50" />
 <img src="icons/Github-Dark.svg" width="50" />
-<img src="icons/MongoDB.svg" width="50" />
+<img src="icons/PyTorch-Dark.svg" width="50" />
+<img src="icons/FastAPI.svg" width="50" />
 <img src="icons/NodeJS-Dark.svg" width="50" />
-<img src="icons/Vite-Dark.svg" width="50" />
-<img src="icons/Electron.svg" width="50" />
 <img src="icons/ExpressJS-Light.svg" width="50" />
 <img src="icons/Docker.svg" width="50" />
-<img src="icons/Chroma.svg" width="50" />
 <img src="icons/Playwright.svg" width="50" />
 
   
