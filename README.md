@@ -17,13 +17,13 @@
 
 <img src="icons/TypeScript.svg" width="50" />
 <img src="icons/JavaScript.svg" width="50" />
-<img src="icons/Java-Light.svg" width="50" />
 <img src="icons/Python-Dark.svg" width="50" />
+<img src="icons/Java-Light.svg" width="50" />
  
 ## My Tech Stack 
 
 <img src="icons/Git.svg" width="50" />
-<img src="icons/Github-Dark.svg" width="50" />
+<img src="icons/Herdr.svg" width="50" />
 <img src="icons/PyTorch-Dark.svg" width="50" />
 <img src="icons/FastAPI.svg" width="50" />
 <img src="icons/NodeJS-Dark.svg" width="50" />
