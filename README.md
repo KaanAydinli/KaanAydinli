@@ -23,7 +23,6 @@
 ## My Tech Stack 
 
 <img src="icons/Git.svg" width="50" />
-<img src="icons/Herdr.svg" width="50" />
 <img src="icons/PyTorch-Dark.svg" width="50" />
 <img src="icons/FastAPI.svg" width="50" />
 <img src="icons/NodeJS-Dark.svg" width="50" />
